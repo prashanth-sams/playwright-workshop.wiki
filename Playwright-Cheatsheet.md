@@ -1,8 +1,10 @@
 ## Runners
 
-### Playwright Installation
+### Playwright project creation from scratch
 ```
 npm init playwright@latest
+# or
+yarn create playwright
 ```
 
 ### Test Runner -> Incognito window

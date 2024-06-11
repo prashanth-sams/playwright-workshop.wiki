@@ -1,16 +1,16 @@
 ## Runners
 
-### Test runner -> Incognito window
+### Test Runner -> Incognito window
 ```
 npx playwright test
 ```
 
-### Test runner -> UI (chromium, firefox, webkit)
+### Test Runner -> UI (chromium, firefox, webkit)
 ```
 npx playwright test --ui
 ```
 
-### Test runner -> specific browser
+### Test Runner -> specific browser
 ```
 npx playwright test --chromium
 ```
@@ -24,3 +24,9 @@ npx playwright test --debug
 ```
 npx playwright show-report
 ```
+
+### Auto-code Generator
+```
+npx playwright codegen
+```
+

@@ -37,3 +37,7 @@ npx playwright show-report
 npx playwright codegen
 ```
 
+
+| Command                              | Description                         |
+|--------------------------------------|-------------------------------------|
+| `npm init playwright@latest <br> # or <br> yarn create playwright`       | Initialize a new Playwright project |

@@ -1,5 +1,10 @@
 ## Runners
 
+### Playwright Installation
+```
+npm init playwright@latest
+```
+
 ### Test Runner -> Incognito window
 ```
 npx playwright test

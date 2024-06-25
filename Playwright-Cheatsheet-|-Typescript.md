@@ -9,3 +9,21 @@
 | Test Runner -> debug mode                        | `npx playwright test --debug`           |
 | HTML Test Report                                 | `npx playwright show-report`            |
 | Auto-code Generator                              | `npx playwright codegen`                |
+
+
+## Actions
+
+### Take Screenshot on Failure
+```
+
+```
+
+### Fixture
+```
+
+```
+
+### Print Console
+```
+console.info('print me!');
+```

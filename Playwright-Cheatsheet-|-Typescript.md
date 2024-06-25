@@ -25,5 +25,30 @@
 
 ### Print Console
 ```
+console.info('text:', text);
 console.info('print me!');
+```
+
+## Validation
+
+### URL contains/should
+```
+expect(page.url()).toContain('https://www.google.com/');
+expect(page.url()).toBe('https://www.google.com/');
+```
+
+### Element Text contains/should
+```
+```
+
+### Element visibility
+```
+```
+
+### Element isPresent
+```
+```
+
+### Element until disappear
+```
 ```

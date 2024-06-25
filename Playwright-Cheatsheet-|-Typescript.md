@@ -35,6 +35,14 @@ console.info('print me!');
 ```
 expect(page.url()).toContain('https://www.google.com/');
 expect(page.url()).toBe('https://www.google.com/');
+expect(page.url()).toEqual('https://www.google.com/');
+```
+
+### URL not contains/should
+```
+expect(page.url()).not.toBe('https://www.google.com/');
+expect(page.url()).not.toContain('https://www.google.com/');
+expect(page.url()).not.toEqual('https://www.google.com/');
 ```
 
 ### Element Text contains/should

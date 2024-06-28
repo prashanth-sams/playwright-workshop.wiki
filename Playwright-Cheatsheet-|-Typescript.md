@@ -23,6 +23,22 @@
 
 ```
 
+### Bypass Authentication through Cookies
+```
+await browser.contexts().forEach(async context => {
+  await context.storageState({ path: './user.json' });
+});
+```
+
+Incorporate the previously saved cookies into your test.
+```
+const fs = require('fs');
+const storageState = JSON.parse(fs.readFileSync('./user.json', 'utf8'));
+
+const context: BrowserContext = await browser.newContext({ storageState });
+const newpage = await context.newPage();
+```
+
 ### Print Console
 ```
 console.info('text:', text);

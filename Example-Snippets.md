@@ -1,4 +1,4 @@
-### Bypass Authentication through Cookies re-use
+### 1. Bypass Authentication through Cookies re-use
 
 ```
 import { test, expect, BrowserContext } from '@playwright/test';

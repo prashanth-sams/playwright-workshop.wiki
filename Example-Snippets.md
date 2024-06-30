@@ -34,6 +34,7 @@ test.describe('Orange HRM - Bypass Authentication', () => {
     const newpage = await context.newPage();
 
     await newpage.goto('https://opensource-demo.orangehrmlive.com/');
+    expect(newpage.url()).toBe('https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index');
 
     await newpage.getByRole('link', { name: 'Admin' }).click();
     await newpage.getByRole('button', { name: ' Add' }).click();

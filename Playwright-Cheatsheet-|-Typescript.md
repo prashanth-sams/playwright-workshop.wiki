@@ -13,6 +13,31 @@
 
 ## Actions
 
+### Generic Actions
+
+| Description                     | Command                          |
+|---------------------------------|----------------------------------|
+| Click element                           | `await page.locator('form i').click();`<br>`await page.click('form i');`    |
+| Click first element             | `await page.locator('form i').first().click();`<br>`await page.click("form i >> nth=0");`               |
+| Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |
+| Enter text                      | `await page.locator('form i').fill('your text');`             |
+| Press Enter key                 | `await page.locator('form i').press('Enter')`<br>`await page.press('form i', 'Enter');`                |
+| Press a specific key | `await page.keyboard.press('KeyA');` |
+| Press a combination of keys     | `page.keyboard.down('Shift');`<br>`page.keyboard.up('Shift');` |
+| Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |
+| Hover over an element | `await page.locator('button#exampleButton').hover();`<br>`await page.hover('button#exampleButton')` |
+| Wait for an element             | `.waitForSelector('selector')`   |
+
+| Check a checkbox                | `.check()`                       |
+| Uncheck a checkbox              | `.uncheck()`                     |
+| Upload a file                   | `.setInputFiles('filePath')`     |
+| Navigate to a URL               | `.goto('http://example.com')`    |
+| Take a screenshot               | `.screenshot({ path: 'screenshot.png' })` |
+| Wait for a timeout              | `.waitForTimeout(3000)`          |
+| Assert text is visible          | `.expect(page).toHaveText('text')` |
+
+
+
 ### Take Screenshot on Failure
 ```
 

@@ -32,13 +32,11 @@
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
 | Navigate to a URL               | `await page.goto('http://example.com');`    |
 | Wait for the page to load completely | `await page.waitForLoadState('load');` |
-
-
-| Take a screenshot               | `.screenshot({ path: 'screenshot.png' })` |
-| Wait for a timeout              | `.waitForTimeout(3000)`          |
-| Assert text is visible          | `.expect(page).toHaveText('text')` |
-
-
+| Title of the page | `await page.title();` |
+| Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
+| Take a screenshot of a specific element | `const element = await page.$('selector-for-element'); if (element) { await element.screenshot({ path: 'element-screenshot.png' }); }` |
+| Take a screenshot of the viewport (visible area) | `await page.screenshot({ path: 'viewport-screenshot.png' });` |
+| Wait for a timeout              | `await page.waitForTimeout(3000);`          |
 
 ### Take Screenshot on Failure
 ```
@@ -89,6 +87,8 @@ expect(page.url()).not.toBe('https://www.google.com/');
 expect(page.url()).not.toContain('https://www.google.com/');
 expect(page.url()).not.toEqual('https://www.google.com/');
 ```
+
+### Text is present in a page
 
 ### Element Text contains/should
 ```

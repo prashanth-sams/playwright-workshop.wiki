@@ -26,7 +26,7 @@ test.describe('Orange HRM - Bypass Authentication', () => {
     });
   });
 
-  test('admin', async ({ page, browser }) => {
+  test('admin', async ({ browser }) => {
     const fs = require('fs');
     const storageState = JSON.parse(fs.readFileSync('./user.json', 'utf8'));
 

@@ -20,16 +20,17 @@
 | Click element                           | `await page.locator('form i').click();`<br>`await page.click('form i');`    |
 | Click first element             | `await page.locator('form i').first().click();`<br>`await page.click("form i >> nth=0");`               |
 | Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |
-| Enter text                      | `await page.locator('form i').fill('your text');`             |
-| Press Enter key                 | `await page.locator('form i').press('Enter')`<br>`await page.press('form i', 'Enter');`                |
+| Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`             |
+| Press Enter key                 | `await page.locator('input#ExampleInput').press('Enter')`<br>`await page.press('input#ExampleInput', 'Enter');`                |
 | Press a specific key | `await page.keyboard.press('KeyA');` |
 | Press a combination of keys     | `page.keyboard.down('Shift');`<br>`page.keyboard.up('Shift');` |
 | Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |
 | Hover over an element | `await page.locator('button#exampleButton').hover();`<br>`await page.hover('button#exampleButton')` |
-| Wait for an element             | `.waitForSelector('selector')`   |
+| Wait for an element             | `await page.waitForSelector('form i');`<br>`await page.waitForSelector('form i', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'detached', timeout: 10000 });`   |
+| Check a checkbox | `await page.check('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').check();`<br>`const isChecked = await page.isChecked('input[type="checkbox"]#exampleCheckbox'); console.log(``Checkbox is checked: ${isChecked}``);` |
+| Uncheck a checkbox | `await page.uncheck('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').uncheck();`<br>`const isUnchecked = await page.isUnchecked('input[type="checkbox"]#exampleUncheckbox'); console.log(``Checkbox is unchecked: ${isUnchecked}``);` |
 
-| Check a checkbox                | `.check()`                       |
-| Uncheck a checkbox              | `.uncheck()`                     |
+
 | Upload a file                   | `.setInputFiles('filePath')`     |
 | Navigate to a URL               | `.goto('http://example.com')`    |
 | Take a screenshot               | `.screenshot({ path: 'screenshot.png' })` |
@@ -68,6 +69,8 @@ const newpage = await context.newPage();
 ```
 console.info('text:', text);
 console.info('print me!');
+
+console.log('print me!');
 ```
 
 ## Validation

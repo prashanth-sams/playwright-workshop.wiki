@@ -22,7 +22,7 @@
 | Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |   ✅   |
 | Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`<br>`await page.fill('input#ExampleInput', 'your text');`             |   ✅   |
 | Press key(s) with element                 | `await page.press('input#ExampleInput', 'Enter');`<br>`await page.locator('input#ExampleInput').press('Enter')`<br>`await page.locator('input#ExampleInput').press('Tab')`<br>`await page.locator('input#ExampleInput').press('ArrowDown')`<br>`await page.locator('input#ExampleInput').press('Shift+ArrowRight')`     |   ✅   |
-| Press a specific key | `await page.keyboard.press('KeyA');` |   ✅   |
+| Press a specific key | `await page.keyboard.press('KeyA');`<br>`await page.keyboard.press('A');` |   ✅   |
 | Press a combination of keys     | `await page.keyboard.press('Meta+ArrowDown');`<br>`await page.keyboard.press('Meta+ArrowUp');` |   ✅   |
 | Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |
 | Hover over an element | `await page.locator('button#exampleButton').hover();`<br>`await page.hover('button#exampleButton')` |
@@ -31,7 +31,10 @@
 | Uncheck a checkbox | `await page.uncheck('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').uncheck();`<br>`const isUnchecked = await page.isUnchecked('input[type="checkbox"]#exampleUncheckbox'); console.log(``Checkbox is unchecked: ${isUnchecked}``);` |
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
 | Navigate to a URL               | `await page.goto('http://example.com');`    |   ✅   |
-| Wait for the page to load completely | `await page.waitForLoadState('load');` |
+| Page reload | `await newpage.reload();` |   ✅   |
+| Navigate back in history | `await newpage.goBack();` |   ✅   |
+| Navigate forward in history | `await newpage.goForward();` |   ✅   |
+| Wait for the page to load completely | `await page.waitForLoadState('load');` |   ✅   |
 | Title of the page | `await page.title();` |
 | Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
 | Take a screenshot of a specific element | `const element = await page.$('selector-for-element'); if (element) { await element.screenshot({ path: 'element-screenshot.png' }); }` |

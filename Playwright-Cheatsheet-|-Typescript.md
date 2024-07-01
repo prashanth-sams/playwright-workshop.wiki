@@ -87,8 +87,10 @@ await page.getByPlaceholder('Username').press(isMac ? 'Meta+A' : 'Control+A');
 
 ## Validation
 
-### URL contains/should
+### URL contain/should
 ```
+await expect(page).toHaveURL('Expected URL');
+
 expect(page.url()).toContain('https://www.google.com/');
 expect(page.url()).toBe('https://www.google.com/');
 expect(page.url()).toEqual('https://www.google.com/');

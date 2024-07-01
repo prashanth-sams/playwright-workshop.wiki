@@ -20,6 +20,7 @@
 | Click element                           | `await page.locator('form i').click();`<br>`await page.click('form i');`    |   ✅   |
 | Click first element             | `await page.locator('form i').first().click();`<br>`await page.click("form i >> nth=0");`               |   ✅   |
 | Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |   ✅   |
+| Double click element                           | `await page.locator('form i').dblclick();`<br>`await page.dblclick('form i');`    |   ✅   |
 | Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`<br>`await page.fill('input#ExampleInput', 'your text');`             |   ✅   |
 | Press key(s) with element                 | `await page.press('input#ExampleInput', 'Enter');`<br>`await page.locator('input#ExampleInput').press('Enter')`<br>`await page.locator('input#ExampleInput').press('Tab')`<br>`await page.locator('input#ExampleInput').press('ArrowDown')`<br>`await page.locator('input#ExampleInput').press('Shift+ArrowRight')`     |   ✅   |
 | Press a specific key | `await page.keyboard.press('KeyA');`<br>`await page.keyboard.press('A');` |   ✅   |
@@ -35,7 +36,7 @@
 | Navigate back in history | `await newpage.goBack();` |   ✅   |
 | Navigate forward in history | `await newpage.goForward();` |   ✅   |
 | Wait for the page to load completely | `await page.waitForLoadState('load');` |   ✅   |
-| Title of the page | `await page.title();` |
+| Title of the page | `await page.title();` |   ✅   |
 | Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
 | Take a screenshot of a specific element | `const element = await page.$('selector-for-element'); if (element) { await element.screenshot({ path: 'element-screenshot.png' }); }` |
 | Take a screenshot of the viewport (visible area) | `await page.screenshot({ path: 'viewport-screenshot.png' });` |
@@ -98,7 +99,14 @@ expect(page.url()).not.toContain('https://www.google.com/');
 expect(page.url()).not.toEqual('https://www.google.com/');
 ```
 
-### Text is present in a page
+### Title validation
+```
+expect(await newpage.title()).toBe('OrangeHRM');
+```
+
+### Text is present in the pagesource
+```
+```
 
 ### Element Text contains/should
 ```

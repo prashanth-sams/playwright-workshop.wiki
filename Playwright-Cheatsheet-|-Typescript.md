@@ -23,7 +23,7 @@
 | Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`<br>`await page.fill('input#ExampleInput', 'your text');`             |   ✅   |
 | Press key(s) with element                 | `await page.press('input#ExampleInput', 'Enter');`<br>`await page.locator('input#ExampleInput').press('Enter')`<br>`await page.locator('input#ExampleInput').press('Tab')`<br>`await page.locator('input#ExampleInput').press('ArrowDown')`<br>`await page.locator('input#ExampleInput').press('Shift+ArrowRight')`     |   ✅   |
 | Press a specific key | `await page.keyboard.press('KeyA');` |   ✅   |
-| Press a combination of keys     | `page.keyboard.down('Shift');`<br>`page.keyboard.up('Shift');` |
+| Press a combination of keys     | `await page.keyboard.down('Shift');`<br>`await page.keyboard.up('Shift');` |
 | Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |
 | Hover over an element | `await page.locator('button#exampleButton').hover();`<br>`await page.hover('button#exampleButton')` |
 | Wait for an element             | `await page.waitForSelector('form i');`<br>`await page.waitForSelector('form i', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'detached', timeout: 10000 });`   |

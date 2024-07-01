@@ -94,7 +94,7 @@ expect(page.url()).toBe('https://www.google.com/');
 expect(page.url()).toEqual('https://www.google.com/');
 ```
 
-### URL not contains/should
+### URL not contain/should
 ```
 expect(page.url()).not.toBe('https://www.google.com/');
 expect(page.url()).not.toContain('https://www.google.com/');
@@ -103,7 +103,7 @@ expect(page.url()).not.toEqual('https://www.google.com/');
 
 ### Title validation
 ```
-expect(await page.title()).toBe('Your Title');
+expect(await page.title()).toBe('Expected Title');
 ```
 
 ### Text is present in the pagesource
@@ -114,6 +114,8 @@ expect(await page.title()).toBe('Your Title');
 ```
 await expect(page.locator('.header')).toHaveText('Expected Text');
 expect(await page.textContent('.header')).toContain('Expected Text');
+
+expect(await page.isVisible('text="Button Text"')).toBe(true);;
 ```
 
 ### Element visibility

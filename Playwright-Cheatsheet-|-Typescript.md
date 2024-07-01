@@ -1,26 +1,26 @@
 ## Runners
 
-| Description                                      | Command                                 |
-|--------------------------------------------------|-----------------------------------------|
-| Initialize a new Playwright project              | `npm init playwright@latest`<br>`# or`<br>`yarn create playwright` |
-| Test Runner -> Incognito window                  | `npx playwright test`                   |
-| Test Runner -> UI (chromium, firefox, webkit)    | `npx playwright test --ui`              |
-| Test Runner -> specific browser                  | `npx playwright test --chromium`        |
-| Test Runner -> debug mode                        | `npx playwright test --debug`           |
-| HTML Test Report                                 | `npx playwright show-report`            |
-| Auto-code Generator                              | `npx playwright codegen`                |
+| Description                                      | Command                                 |                                         |
+|--------------------------------------------------|-----------------------------------------|-----------------------------------------|
+| Initialize a new Playwright project              | `npm init playwright@latest`<br>`# or`<br>`yarn create playwright` |   ✅   |
+| Test Runner -> Incognito window                  | `npx playwright test`                   |   ✅   |
+| Test Runner -> UI (chromium, firefox, webkit)    | `npx playwright test --ui`              |   ✅   |
+| Test Runner -> specific browser                  | `npx playwright test --chromium`        |   ✅   |
+| Test Runner -> debug mode                        | `npx playwright test --debug`           |   ✅   |
+| HTML Test Report                                 | `npx playwright show-report`            |   ✅   |
+| Auto-code Generator                              | `npx playwright codegen`                |   ✅   |
 
 
 ## Actions
 
 ### Generic Actions
 
-| Description                     | Command                          |
-|---------------------------------|----------------------------------|
-| Click element                           | `await page.locator('form i').click();`<br>`await page.click('form i');`    |
-| Click first element             | `await page.locator('form i').first().click();`<br>`await page.click("form i >> nth=0");`               |
-| Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |
-| Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`             |
+| Description                     | Command                          |                                         |
+|---------------------------------|----------------------------------|-----------------------------------------|
+| Click element                           | `await page.locator('form i').click();`<br>`await page.click('form i');`    |   ✅   |
+| Click first element             | `await page.locator('form i').first().click();`<br>`await page.click("form i >> nth=0");`               |   ✅   |
+| Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |   ✅   |
+| Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`<br>`await page.fill('input#ExampleInput', 'your text');`             |   ✅   |
 | Press Enter key                 | `await page.locator('input#ExampleInput').press('Enter')`<br>`await page.press('input#ExampleInput', 'Enter');`                |
 | Press a specific key | `await page.keyboard.press('KeyA');` |
 | Press a combination of keys     | `page.keyboard.down('Shift');`<br>`page.keyboard.up('Shift');` |
@@ -30,7 +30,7 @@
 | Check a checkbox | `await page.check('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').check();`<br>`const isChecked = await page.isChecked('input[type="checkbox"]#exampleCheckbox'); console.log(``Checkbox is checked: ${isChecked}``);` |
 | Uncheck a checkbox | `await page.uncheck('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').uncheck();`<br>`const isUnchecked = await page.isUnchecked('input[type="checkbox"]#exampleUncheckbox'); console.log(``Checkbox is unchecked: ${isUnchecked}``);` |
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
-| Navigate to a URL               | `await page.goto('http://example.com');`    |
+| Navigate to a URL               | `await page.goto('http://example.com');`    |   ✅   |
 | Wait for the page to load completely | `await page.waitForLoadState('load');` |
 | Title of the page | `await page.title();` |
 | Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |

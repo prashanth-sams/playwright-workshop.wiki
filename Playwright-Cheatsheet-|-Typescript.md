@@ -36,12 +36,13 @@
 | Page reload | `await page.reload();` |   ✅   |
 | Navigate back in history | `await page.goBack();` |   ✅   |
 | Navigate forward in history | `await page.goForward();` |   ✅   |
-| Wait for the page to load completely | `await page.waitForLoadState('load');` |   ✅   |
 | Title of the page | `await page.title();` |   ✅   |
 | Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
 | Take a screenshot of a specific element | `const element = await page.$('selector-for-element'); if (element) { await element.screenshot({ path: 'element-screenshot.png' }); }` |
 | Take a screenshot of the viewport (visible area) | `await page.screenshot({ path: 'viewport-screenshot.png' });` |
-| Wait for a timeout              | `await page.waitForTimeout(3000);`          |   ✅   |
+| Wait for the page to load | `await page.waitForLoadState('load');` |   ✅   |
+| Wait for a timeout              | `await page.waitForTimeout(3000); // wait for 3 seconds`          |   ✅   |
+| Wait for element to appear              | `await page.waitForSelector('.header');`          |   ✅   |
 
 ### Take Screenshot on Failure
 ```
@@ -111,11 +112,12 @@ expect(await page.title()).toBe('OrangeHRM');
 
 ### Element Text contains/should
 ```
-expect(await page.textContent('.main-header')).toContain('expected text');
+expect(await page.textContent('.header')).toContain('expected text');
 ```
 
 ### Element visibility
 ```
+expect(await page.isVisible('.header')).toBe(true);
 ```
 
 ### Element isPresent

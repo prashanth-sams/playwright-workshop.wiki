@@ -39,7 +39,7 @@
 | Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
 | Take a screenshot of a specific element | `const element = await page.$('selector-for-element'); if (element) { await element.screenshot({ path: 'element-screenshot.png' }); }` |
 | Take a screenshot of the viewport (visible area) | `await page.screenshot({ path: 'viewport-screenshot.png' });` |
-| Wait for a timeout              | `await page.waitForTimeout(3000);`          |
+| Wait for a timeout              | `await page.waitForTimeout(3000);`          |   ✅   |
 
 ### Take Screenshot on Failure
 ```

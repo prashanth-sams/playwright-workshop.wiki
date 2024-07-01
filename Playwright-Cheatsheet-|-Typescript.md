@@ -22,6 +22,7 @@
 | Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |   ✅   |
 | Double click element                           | `await page.locator('form i').dblclick();`<br>`await page.dblclick('form i');`    |   ✅   |
 | Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`<br>`await page.fill('input#ExampleInput', 'your text');`             |   ✅   |
+| Type into input field (deprecated)                      | `await page.locator('input#ExampleInput').type('your text');`<br>`await page.type('input#ExampleInput', 'your text');`             |   ✅   |
 | Press key(s) with element                 | `await page.press('input#ExampleInput', 'Enter');`<br>`await page.locator('input#ExampleInput').press('Enter')`<br>`await page.locator('input#ExampleInput').press('Tab')`<br>`await page.locator('input#ExampleInput').press('ArrowDown')`<br>`await page.locator('input#ExampleInput').press('Shift+ArrowRight')`     |   ✅   |
 | Press a specific key | `await page.keyboard.press('KeyA');`<br>`await page.keyboard.press('A');` |   ✅   |
 | Press a combination of keys     | `await page.keyboard.press('Meta+ArrowDown');`<br>`await page.keyboard.press('Meta+ArrowUp');` |   ✅   |
@@ -122,4 +123,12 @@ expect(await newpage.title()).toBe('OrangeHRM');
 
 ### Element until disappear
 ```
+```
+
+## Selectors
+
+### Text
+#### click with text
+```
+await page.click('text="Button Text"');
 ```

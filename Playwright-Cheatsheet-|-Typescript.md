@@ -103,7 +103,7 @@ expect(page.url()).not.toEqual('https://www.google.com/');
 
 ### Title validation
 ```
-expect(await page.title()).toBe('OrangeHRM');
+expect(await page.title()).toBe('Your Title');
 ```
 
 ### Text is present in the pagesource
@@ -112,7 +112,8 @@ expect(await page.title()).toBe('OrangeHRM');
 
 ### Element Text contains/should
 ```
-expect(await page.textContent('.header')).toContain('expected text');
+await expect(page.locator('.header')).toHaveText('Expected Text');
+expect(await page.textContent('.header')).toContain('Expected Text');
 ```
 
 ### Element visibility

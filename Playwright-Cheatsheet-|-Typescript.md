@@ -29,8 +29,8 @@
 | Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |
 | Hover over an element | `await page.locator('button#exampleButton').hover();`<br>`await page.hover('button#exampleButton')` |
 | Wait for an element             | `await page.waitForSelector('form i');`<br>`await page.waitForSelector('form i', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'detached', timeout: 10000 });`   |
-| Check a checkbox | `await page.check('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').check();`<br>`const isChecked = await page.isChecked('input[type="checkbox"]#exampleCheckbox'); console.log(``Checkbox is checked: ${isChecked}``);` |
-| Uncheck a checkbox | `await page.uncheck('input[type="checkbox"]#exampleCheckbox');`<br>`await page.locator('input[type="checkbox"]#exampleCheckbox').uncheck();`<br>`const isUnchecked = await page.isUnchecked('input[type="checkbox"]#exampleUncheckbox'); console.log(``Checkbox is unchecked: ${isUnchecked}``);` |
+| Check a checkbox | `await page.check('input#checkbox'); // check a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // check a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // select a radio button` |
+| Uncheck a checkbox | `await page.check('input#checkbox'); // uncheck a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // uncheck a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // unselect a radio button` |
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
 | Navigate to a URL               | `await page.goto('http://example.com');`    |   ✅   |
 | Page reload | `await newpage.reload();` |   ✅   |

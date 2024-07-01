@@ -33,9 +33,9 @@
 | Uncheck a checkbox | `await page.check('input#checkbox'); // uncheck a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // uncheck a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // unselect a radio button` |
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
 | Navigate to a URL               | `await page.goto('http://example.com');`    |   ✅   |
-| Page reload | `await newpage.reload();` |   ✅   |
-| Navigate back in history | `await newpage.goBack();` |   ✅   |
-| Navigate forward in history | `await newpage.goForward();` |   ✅   |
+| Page reload | `await page.reload();` |   ✅   |
+| Navigate back in history | `await page.goBack();` |   ✅   |
+| Navigate forward in history | `await page.goForward();` |   ✅   |
 | Wait for the page to load completely | `await page.waitForLoadState('load');` |   ✅   |
 | Title of the page | `await page.title();` |   ✅   |
 | Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
@@ -102,7 +102,7 @@ expect(page.url()).not.toEqual('https://www.google.com/');
 
 ### Title validation
 ```
-expect(await newpage.title()).toBe('OrangeHRM');
+expect(await page.title()).toBe('OrangeHRM');
 ```
 
 ### Text is present in the pagesource
@@ -111,6 +111,7 @@ expect(await newpage.title()).toBe('OrangeHRM');
 
 ### Element Text contains/should
 ```
+expect(await page.textContent('.main-header')).toContain('expected text');
 ```
 
 ### Element visibility

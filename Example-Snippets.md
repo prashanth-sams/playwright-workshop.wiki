@@ -8,7 +8,10 @@ test.describe('Orange HRM - Bypass Authentication', () => {
   test.beforeAll('authenticate', async ({ browser }) => {
 
     const fs = require('fs');
-    fs.unlinkSync('./user.json');
+
+    if (fs.existsSync('./user.json')) {
+      fs.unlinkSync('./user.json');
+    }
 
     const context = await browser.newContext();
     const page = await context.newPage();

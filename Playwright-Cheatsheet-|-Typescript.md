@@ -36,9 +36,9 @@
 | Navigate back in history | `await page.goBack();` |   ✅   |
 | Navigate forward in history | `await page.goForward();` |   ✅   |
 | Title of the page | `await page.title();` |   ✅   |
-| Take a full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |
-| Take a screenshot of a specific element | `const element = await page.$('selector-for-element'); if (element) { await element.screenshot({ path: 'element-screenshot.png' }); }` |
-| Take a screenshot of the viewport (visible area) | `await page.screenshot({ path: 'viewport-screenshot.png' });` |
+| Full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |   ✅   |
+| Viewport screenshot (visible area) | `await page.screenshot({ path: 'screenshot.png' });` |   ✅   |
+| Element screenshot | `await page.locator('.header').screenshot({ path: 'screenshot.png' });` |
 | Wait for the page to load | `await page.waitForLoadState('load');` |   ✅   |
 | Wait for a timeout              | `await page.waitForTimeout(3000); // wait for 3 seconds`          |   ✅   |
 | Wait for an element             | `await page.waitForSelector('.header'); // wait for an element to appear`<br>`await page.waitForSelector('.header', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('.header', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('.header', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('.header', { state: 'detached', timeout: 10000 });`   |   ✅   |

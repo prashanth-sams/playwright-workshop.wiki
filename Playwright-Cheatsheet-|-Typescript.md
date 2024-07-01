@@ -38,7 +38,7 @@
 | Title of the page | `await page.title();` |   ✅   |
 | Full page screenshot               | `await page.screenshot({ path: 'screenshot.png', fullPage: true });` |   ✅   |
 | Viewport screenshot (visible area) | `await page.screenshot({ path: 'screenshot.png' });` |   ✅   |
-| Element screenshot | `await page.locator('.header').screenshot({ path: 'screenshot.png' });` |
+| Element screenshot | `await page.locator('.header').screenshot({ path: 'screenshot.png' });` |   ✅   |
 | Wait for the page to load | `await page.waitForLoadState('load');` |   ✅   |
 | Wait for a timeout              | `await page.waitForTimeout(3000); // wait for 3 seconds`          |   ✅   |
 | Wait for an element             | `await page.waitForSelector('.form'); // wait for an element to appear`<br>`await page.waitForSelector('.form', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('.form', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('.form', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('.form', { state: 'detached', timeout: 10000 });`   |   ✅   |
@@ -103,6 +103,7 @@ expect(page.url()).not.toEqual('https://www.google.com/');
 
 ### Title validation
 ```
+await expect(page).toHaveTitle('Expected Title');
 expect(await page.title()).toBe('Expected Title');
 ```
 

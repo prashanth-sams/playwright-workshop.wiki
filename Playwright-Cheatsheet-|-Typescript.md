@@ -72,6 +72,13 @@ console.info('print me!');
 console.log('print me!');
 ```
 
+### Handle conditions with Dynamic platform
+```
+const isMac = process.platform === 'darwin';
+console.log('isMac:', isMac);
+await page.getByPlaceholder('Username').press(isMac ? 'Meta+A' : 'Control+A');
+```
+
 ## Validation
 
 ### URL contains/should

@@ -21,7 +21,7 @@
 | Click first element             | `await page.locator('form i').first().click();`<br>`await page.click("form i >> nth=0");`               |   ✅   |
 | Click specific element          | `await page.locator('form i').nth(3).click();`<br>`await page.click("form i >> nth=3");`                |   ✅   |
 | Enter text                      | `await page.locator('input#ExampleInput').fill('your text');`<br>`await page.fill('input#ExampleInput', 'your text');`             |   ✅   |
-| Press Enter key                 | `await page.locator('input#ExampleInput').press('Enter')`<br>`await page.press('input#ExampleInput', 'Enter');`                |
+| Press Enter key                 | `await page.locator('input#ExampleInput').press('Enter')`<br>`await page.press('input#ExampleInput', 'Enter');`                |   ✅   |
 | Press a specific key | `await page.keyboard.press('KeyA');` |
 | Press a combination of keys     | `page.keyboard.down('Shift');`<br>`page.keyboard.up('Shift');` |
 | Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |

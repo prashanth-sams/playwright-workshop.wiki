@@ -28,7 +28,6 @@
 | Press a combination of keys     | `await page.keyboard.press('Meta+ArrowDown');`<br>`await page.keyboard.press('Meta+ArrowUp');` |   ✅   |
 | Select an option | `await page.selectOption('select#exampleDropdown', 'optionValue');`<br>`await page.selectOption('select#exampleDropdown', { label: 'Option Label' });`<br>`await page.selectOption('select#exampleDropdown', { index: 1 });` |
 | Hover over an element | `await page.locator('button#exampleButton').hover();`<br>`await page.hover('button#exampleButton')` |
-| Wait for an element             | `await page.waitForSelector('form i');`<br>`await page.waitForSelector('form i', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('form i', { state: 'detached', timeout: 10000 });`   |
 | Check a checkbox | `await page.check('input#checkbox'); // check a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // check a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // select a radio button` |
 | Uncheck a checkbox | `await page.check('input#checkbox'); // uncheck a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // uncheck a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // unselect a radio button` |
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
@@ -42,7 +41,8 @@
 | Take a screenshot of the viewport (visible area) | `await page.screenshot({ path: 'viewport-screenshot.png' });` |
 | Wait for the page to load | `await page.waitForLoadState('load');` |   ✅   |
 | Wait for a timeout              | `await page.waitForTimeout(3000); // wait for 3 seconds`          |   ✅   |
-| Wait for element to appear              | `await page.waitForSelector('.header');`          |   ✅   |
+| Wait for an element             | `await page.waitForSelector('.header'); // wait for an element to appear`<br>`await page.waitForSelector('.header', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('.header', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('.header', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('.header', { state: 'detached', timeout: 10000 });`   |   ✅   |
+
 
 ### Take Screenshot on Failure
 ```

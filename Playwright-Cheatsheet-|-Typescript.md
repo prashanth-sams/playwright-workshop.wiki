@@ -41,7 +41,7 @@
 | Element screenshot | `await page.locator('.header').screenshot({ path: 'screenshot.png' });` |   ✅   |
 | Wait for the page to load | `await page.waitForLoadState('load');` |   ✅   |
 | Wait for a timeout              | `await page.waitForTimeout(3000); // wait for 3 seconds`          |   ✅   |
-| Wait for an element             | `await page.waitForSelector('.form'); // wait for an element to appear`<br>`await page.waitForSelector('.form', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('.form', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('.form', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('.form', { state: 'detached', timeout: 10000 });`   |   ✅   |
+| Wait for an element             | `await page.waitForSelector('.po'); // wait for an element to appear`<br>`await page.waitForSelector('.po', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('.po', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('.po', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('.po', { state: 'detached', timeout: 10000 });`   |   ✅   |
 
 
 ### Take Screenshot on Failure

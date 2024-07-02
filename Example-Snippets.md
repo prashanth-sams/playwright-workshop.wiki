@@ -43,6 +43,8 @@ test.describe('Orange HRM - Bypass Authentication', () => {
 
     await newpage.getByRole('link', { name: 'Admin' }).click();
     await newpage.getByRole('button', { name: ' Add' }).click();
+
+    await browser.close();
   });
 
 });

@@ -27,6 +27,8 @@ test.describe('Orange HRM - Bypass Authentication', () => {
     await browser.contexts().forEach(async context => {
       await context.storageState({ path: './user.json' });
     });
+
+    await context.close();
   });
 
   test('admin', async ({ browser }) => {

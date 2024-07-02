@@ -47,11 +47,6 @@
 | Wait for an element to disappear            | `await page.waitForSelector('.po', { state: 'detached', timeout: 10000 }); // wait until an element is removed from the DOM 🔺`<br>`await page.locator('.header').waitFor({ state: 'detached', timeout: 10000 });`   |   ✅   |
 
 
-### Take Screenshot on Failure
-```
-
-```
-
 ### Fixture
 ```
 

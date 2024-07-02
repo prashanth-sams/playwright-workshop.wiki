@@ -40,8 +40,11 @@
 | Viewport screenshot (visible area) | `await page.screenshot({ path: 'screenshot.png' });` |   ✅   |
 | Element screenshot | `await page.locator('.header').screenshot({ path: 'screenshot.png' });` |   ✅   |
 | Wait for the page to load | `await page.waitForLoadState('load');` |   ✅   |
-| Wait for a timeout              | `await page.waitForTimeout(3000); // wait for 3 seconds`          |   ✅   |
-| Wait for an element             | `await page.waitForSelector('.po'); // wait for an element to appear`<br>`await page.waitForSelector('.po', { state: 'visible', timeout: 10000 });`<br>`await page.waitForSelector('.po', { state: 'hidden', timeout: 10000 });`<br>`await page.waitForSelector('.po', { state: 'attached', timeout: 10000 });`<br>`await page.waitForSelector('.po', { state: 'detached', timeout: 10000 });`   |   ✅   |
+| Wait for a timeout              | `await page.waitForTimeout(3000); // sleep for 3 seconds`          |   ✅   |
+| Wait for an element to be visible            | `await page.waitForSelector('.po'); 🔺`<br>`await page.waitForSelector('.po', { state: 'visible', timeout: 10000 });`<br>`await page.locator('.header').waitFor({ state: 'visible', timeout: 10000 });`   |   ✅   |
+| Wait for an element to be hidden            | `await page.waitForSelector('.po', { state: 'hidden', timeout: 10000 }); 🔺`<br>`await page.locator('.header').waitFor({ state: 'hidden', timeout: 10000 });`   |   ✅   |
+| Wait for an element to be present in DOM            | `await page.waitForSelector('.po', { state: 'attached', timeout: 10000 }); // it is not necessary for an element to be visible in DOM 🔺`<br>`await page.locator('.header').waitFor({ state: 'attached', timeout: 10000 });`   |   ✅   |
+| Wait for an element to disappear            | `await page.waitForSelector('.po', { state: 'detached', timeout: 10000 }); // wait until an element is removed from the DOM 🔺`<br>`await page.locator('.header').waitFor({ state: 'detached', timeout: 10000 });`   |   ✅   |
 
 
 ### Take Screenshot on Failure
@@ -131,8 +134,29 @@ expect(await page.locator('.header').isVisible()).toBe(true);
 expect(await page.locator('.header').count() > 0).toBe(true);
 ```
 
-### Element until disappear
+### Element is Hidden?
 ```
+expect(await page.locator('.header').isHidden()).toBe(true);
+```
+
+### Element is Checked?
+```
+expect(await page.locator('.header').isChecked()).toBe(true);
+```
+
+### Element is Enabled?
+```
+expect(await page.locator('.header').isEnabled()).toBe(true);
+```
+
+### Element is Disabled?
+```
+expect(await page.locator('.header').isDisabled()).toBe(true);
+```
+
+### Element is Editable?
+```
+expect(await page.locator('.header').isEditable()).toBe(true);
 ```
 
 ## Selectors

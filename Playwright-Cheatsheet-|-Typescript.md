@@ -123,13 +123,12 @@ expect(await page.textContent('.header')).toContain('Expected Text');
 expect(await page.isVisible('text="Button Text"')).toBe(true);
 ```
 
-### Element visibility
+### Element is visible / is present?
 ```
-expect(await page.isVisible('.header')).toBe(true);
-```
+expect(await page.isVisible('.header')).toBe(true); 🔺
 
-### Element isPresent
-```
+expect(await page.locator('.header').isVisible()).toBe(true);
+expect(await page.locator('.header').count() > 0).toBe(true);
 ```
 
 ### Element until disappear

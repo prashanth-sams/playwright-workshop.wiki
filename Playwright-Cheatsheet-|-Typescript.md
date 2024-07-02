@@ -89,8 +89,7 @@ await page.getByPlaceholder('Username').press(isMac ? 'Meta+A' : 'Control+A');
 
 ### URL contain/should
 ```
-await expect(page).toHaveURL('Expected URL');
-
+await expect(page).toHaveURL('Expected URL'); 🔺
 expect(page.url()).toContain('https://www.google.com/');
 expect(page.url()).toBe('https://www.google.com/');
 expect(page.url()).toEqual('https://www.google.com/');
@@ -105,20 +104,23 @@ expect(page.url()).not.toEqual('https://www.google.com/');
 
 ### Title validation
 ```
-await expect(page).toHaveTitle('Expected Title');
+await expect(page).toHaveTitle('Expected Title'); 🔺
 expect(await page.title()).toBe('Expected Title');
 ```
 
-### Text is present in the pagesource
+### Text validation in the page source
 ```
+const pageContent = await page.content();
+expect(pageContent).toContain('Expected Text');
+expect(pageContent.includes('Expected Text')).toBe(true);
 ```
 
 ### Element Text contains/should
 ```
-await expect(page.locator('.header')).toHaveText('Expected Text');
+await expect(page.locator('.header')).toHaveText('Expected Text'); 🔺
 expect(await page.textContent('.header')).toContain('Expected Text');
 
-expect(await page.isVisible('text="Button Text"')).toBe(true);;
+expect(await page.isVisible('text="Button Text"')).toBe(true);
 ```
 
 ### Element visibility

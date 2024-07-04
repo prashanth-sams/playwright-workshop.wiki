@@ -165,6 +165,14 @@ test.skip();
 ```
 test.skip(browserName === 'firefox', 'This test is not yet supported in WebKit');
 ```
+### Test Steps
+```
+test('your test name', async ({ browser }) => {
+    test.step('your step name', async () => {
+        ...
+    });
+});
+```
 
 ## Selectors
 

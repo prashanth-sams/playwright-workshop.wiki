@@ -4,6 +4,7 @@
 |--------------------------------------------------|-----------------------------------------|-----------------------------------------|
 | Initialize a new Playwright project              | `npm init playwright@latest`<br>`# or`<br>`yarn create playwright` |   ✅   |
 | Test Runner -> Incognito window                  | `npx playwright test`                   |   ✅   |
+| Test Runner -> Parallel Test                     | `npx playwright test --workers 2`       |   ✅   |
 | Test Runner -> UI (chromium, firefox, webkit)    | `npx playwright test --ui`              |   ✅   |
 | Test Runner -> specific browser                  | `npx playwright test --chromium`        |   ✅   |
 | Test Runner -> debug mode                        | `npx playwright test --debug`           |   ✅   |

@@ -32,7 +32,7 @@
 | Check a checkbox | `await page.check('input#checkbox'); // check a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // check a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // select a radio button` |
 | Uncheck a checkbox | `await page.check('input#checkbox'); // uncheck a checkbox`<br>`await page.check('input[type="checkbox"]#checkboxOption'); // uncheck a checkbox`<br>`await page.check('input[type="radio"]#radioOption'); // unselect a radio button` |
 | Upload a file | `await page.setInputFiles('input[type="file"]#fileInput', 'path/to/your/file.txt');` |
-| Navigate to a URL               | `await page.goto('http://example.com');`    |   ✅   |
+| Navigate to a URL               | `await page.goto('http://example.com');`<br>`await page.goto('http://example.com', { waitUntil: 'domcontentloaded' });`    |   ✅   |
 | Page reload | `await page.reload();` |   ✅   |
 | Navigate back in history | `await page.goBack();` |   ✅   |
 | Navigate forward in history | `await page.goForward();` |   ✅   |

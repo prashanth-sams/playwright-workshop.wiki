@@ -12,3 +12,5 @@
 - By default, the global wait is set to 30 seconds
 - Some of the objects are deprecated
 - Install `Playwright Test for VSCode` plugin as VS Code Test Runner
+
+<img width="1207" alt="image" src="https://github.com/prashanth-sams/playwright-workshop/assets/2948696/afc46fa5-6d9e-428f-9463-f757291e7027">

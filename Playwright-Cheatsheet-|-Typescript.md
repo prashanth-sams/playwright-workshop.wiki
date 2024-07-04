@@ -155,6 +155,17 @@ expect(await page.locator('.header').isDisabled()).toBe(true);
 expect(await page.locator('.header').isEditable()).toBe(true);
 ```
 
+## Tweaking Playwright Tests
+
+### Skip Tests
+```
+test.skip();
+```
+### Skip Tests with conditions
+```
+test.skip(browserName === 'firefox', 'This test is not yet supported in WebKit');
+```
+
 ## Selectors
 
 ### Text

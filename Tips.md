@@ -5,6 +5,7 @@
   - Selenium uses WebDriver remote control interface which enables introspection and control of user agents
   - Playwright uses Chrome Driver Protocol (CDP) [uses Chrome DevTool protocol like Selenium but Playwright is built better]
 - Playwright has native parallel execution support
+- Playwright has the native auto-waiting mechanism unlike Selenium
 
 ## Tips
 - By default, the headless mode is enabled

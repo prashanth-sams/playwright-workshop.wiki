@@ -163,7 +163,7 @@ test.skip();
 ```
 ### Skip Tests with conditions
 ```
-test.skip(browserName === 'firefox', 'This test is not yet supported in WebKit');
+test.skip(browserName === 'firefox', 'This test is not yet supported in firefox');
 ```
 ### Test Steps
 ```

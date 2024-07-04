@@ -11,3 +11,4 @@
 - By default, the headless mode is enabled
 - By default, the global wait is set to 30 seconds
 - Some of the objects are deprecated
+- Install `Playwright Test for VSCode` plugin as VS Code Test Runner

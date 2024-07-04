@@ -1,5 +1,10 @@
+### Why Playwright?
 
-- Playwright is faster than Selenium
+#### Speed
+- Playwright is modern and faster than Selenium due to its clean architecture
+  - Selenium uses WebDriver remote control interface which enables introspection and control of user agents
+  - Playwright uses Chrome Driver Protocol (CDP) [uses Chrome DevTool protocol like Selenium but Playwright is built better]
+- Playwright has native parallel execution support
 
 - By default, the headless mode is enabled
 - By default, the global wait is set to 30 seconds

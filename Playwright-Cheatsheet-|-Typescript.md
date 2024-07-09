@@ -182,19 +182,21 @@ test('your test name', async ({ browser }) => {
 await page.click('text="Button Text"');
 ```
 
-## Test Mode
-#### Add the below snippet on top of your spec file to execute tests of that specific file to run in a serial mode. Avoid using `page.goto('..');` in your test module while running in serial mode.
-```
-test.describe.configure({ mode: 'serial' });
-```
-#### Add the below snippet on top of your spec file to execute tests of that specific file to run in a parallel mode. Use `page.goto('..');` in your test module while running in parallel mode.
-```
-test.describe.configure({ mode: 'parallel' });
-```
+
 
 ## Miscellaneous
 #### Page Load
 ```
 await page.goto('/', { waitUntil: 'domcontentloaded' });
 await page.waitForLoadState('load');
+```
+
+#### Test Modes
+Add the below snippet on top of your spec file to execute tests of that specific file to run in a serial mode. Avoid using `page.goto('..');` in your test module while running in serial mode.
+```
+test.describe.configure({ mode: 'serial' });
+```
+Add the below snippet on top of your spec file to execute tests of that specific file to run in a parallel mode. Use `page.goto('..');` in your test module while running in parallel mode.
+```
+test.describe.configure({ mode: 'parallel' });
 ```

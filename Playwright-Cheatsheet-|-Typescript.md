@@ -176,11 +176,28 @@ test('your test name', async ({ browser }) => {
 
 ## Selectors
 
-### Text
-#### click with text
+
+### Text Selectors
+Locate elements by their text content
+
+#### Full-text match
 ```
 await page.click('text="Button Text"');
+await page.locator('text=Button Text').click();
 ```
+
+#### Partial text match
+```
+await page.click('text=Button ');
+await page.locator('text=Button ').click();
+```
+
+Other ways to locate text...
+
+| Description                     | Command                          |                                         |
+|---------------------------------|----------------------------------|-----------------------------------------|
+| Locate with text using method | `await page.getByText('Button Text').click();` |   ✅   |
+| Locate with XPath selectors | `await page.click('//*[text()="Button Text"]');`<br>`await page.locator('//*[text()="Button Text"]').click();` |
 
 ## Locator Methods
 
@@ -192,7 +209,7 @@ await page.click('text="Button Text"');
 | getByPlaceholder |  |
 | getByRole |  |
 | getByTestId |  |
-| getByText |  |
+| getByText | `await page.getByText('Button Text').click();` |   ✅   |
 | getByTitle |  |
 
 

@@ -192,3 +192,9 @@ test.describe.configure({ mode: 'serial' });
 test.describe.configure({ mode: 'parallel' });
 ```
 
+## Miscellaneous
+#### Page Load
+```
+await page.goto('/', { waitUntil: 'domcontentloaded' });
+await page.waitForLoadState('load');
+```

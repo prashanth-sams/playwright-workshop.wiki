@@ -182,6 +182,18 @@ test('your test name', async ({ browser }) => {
 await page.click('text="Button Text"');
 ```
 
+## Locator Methods
+
+| Description                     | Command                          |                                         |
+|---------------------------------|----------------------------------|-----------------------------------------|
+| getAttribute |  |
+| getByAltText |  |
+| getByLabel |  |
+| getByPlaceholder |  |
+| getByRole |  |
+| getByTestId |  |
+| getByText |  |
+| getByTitle |  |
 
 
 ## Miscellaneous

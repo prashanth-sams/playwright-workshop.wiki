@@ -197,7 +197,40 @@ Other ways to locate text...
 | Description                     | Command                          |                                         |
 |---------------------------------|----------------------------------|-----------------------------------------|
 | Locate with text using method | `await page.getByText('Button Text').click();` |   ✅   |
-| Locate with XPath selectors | `await page.click('//*[text()="Button Text"]');`<br>`await page.locator('//*[text()="Button Text"]').click();` |
+| Locate with XPath selectors | `await page.click('//*[text()="Button Text"]');`<br>`await page.locator('//*[text()="Button Text"]').click();` |   ✅   |
+| Locate with CSS selectors | `await page.click('button.my-class:text("Button Text")');`<br>`await page.locator('button.my-class:text("Button Text")').click();` |   ✅   |
+
+### CSS Selectors
+```
+await page.click('[type="submit"]');
+await page.locator('[type="submit"]').click();
+```
+
+#### Locate Element using text
+```
+await page.click('button.class:text("Button Text")');
+await page.locator('button.class:text("Button Text")').click();
+```
+
+
+
+### XPath Selectors
+```
+await page.click('//button[@type="submit"]');
+await page.locator('//button[@type="submit"]').click();
+```
+
+### Role Selectors
+```
+```
+
+### Combining Selectors
+```
+```
+
+### nth-Child Selectors
+```
+```
 
 ## Locator Methods
 

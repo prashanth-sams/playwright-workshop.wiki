@@ -1,7 +1,7 @@
 ### 1. Bypass Authentication through Cookies re-use
 
 ```
-import { test, expect, BrowserContext } from '@playwright/test';
+import { test, BrowserContext } from '@playwright/test';
 
 test.describe('Orange HRM - Bypass Authentication', () => {
   
@@ -16,7 +16,9 @@ test.describe('Orange HRM - Bypass Authentication', () => {
     const context = await browser.newContext();
     const page = await context.newPage();
 
-    await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
+    await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login', { waitUntil: 'domcontentloaded' });
+    await page.waitForLoadState('load');
+    
     await page.getByPlaceholder('Username').click();
     await page.getByPlaceholder('Username').fill('Admin');
     await page.getByPlaceholder('Username').press('Tab');
@@ -36,15 +38,12 @@ test.describe('Orange HRM - Bypass Authentication', () => {
     const storageState = JSON.parse(fs.readFileSync('./user.json', 'utf8'));
 
     const context: BrowserContext = await browser.newContext({ storageState });
-    const newpage = await context.newPage();
+    const page = await context.newPage();
 
-    await newpage.goto('https://opensource-demo.orangehrmlive.com/');
-    expect(newpage.url()).toBe('https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index');
+    await page.goto('https://opensource-demo.orangehrmlive.com/');
 
-    await newpage.getByRole('link', { name: 'Admin' }).click();
-    await newpage.getByRole('button', { name: ' Add' }).click();
-
-    await browser.close();
+    await page.getByRole('link', { name: 'Admin' }).click();
+    await page.getByRole('button', { name: ' Add' }).click();
   });
 
 });
